@@ -179,13 +179,13 @@
 #reviewer .reviewer-badge {
   position: absolute;
   right: 30px;
-  bottom: 50px;
+  bottom: 40px;
   margin: 0;
 }
 
 #reviewer .reviewer-badge img {
   display: block;
-  width: 160px;
+  width: 150px;
   height: auto;
 }
 
