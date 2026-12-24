@@ -170,31 +170,38 @@
   }
 }
 
+
 /* JMLR reviewer badge */
+#reviewer {
+  position: relative;
+}
+
 #reviewer .reviewer-badge {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 8px;
+  position: absolute;
+  right: 24px;
+  bottom: 40px;
+  margin: 0;
 }
 
 #reviewer .reviewer-badge img {
   display: block;
-  width: 160px;
+  width: 150px;
   height: auto;
 }
 
 /* JMLR reviewer badge on mobile */
-@media (max-width: 510px) {
+@media (max-width: 760px) {
   #reviewer .reviewer-badge {
+    position: static;
+    display: flex;
     justify-content: center;
-    margin-top: 16px;
+    margin-top: 8px;
   }
 
   #reviewer .reviewer-badge img {
     width: 140px;
   }
 }
-
 
 
 
